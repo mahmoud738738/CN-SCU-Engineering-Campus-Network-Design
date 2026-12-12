@@ -65,7 +65,7 @@ SCU-Engineering-Campus-Network-Design/
 │   ├── SCU_Engineering_Network_Design_Proposal.pdf     # Full engineering design proposal (9 pages)
 │   └── SCU_Engineering_Network_Report.pdf              # Final project technical report (9 pages)
 ├── presentation/
-│   └── SCU_Engineering_Network_Presentation_8Members.pptx  # 11-slide animated presentation (1 slide/member)
+│   └── SCU_Engineering_Network_Presentation.pptx           # 11-slide technical presentation
 ├── figures/
 │   ├── 01_packet_tracer_topology.png
 │   ├── 02_logical_architecture.png
@@ -87,15 +87,7 @@ SCU-Engineering-Campus-Network-Design/
 
 ---
 
-## Project Team (8 Members)
+## Author
 
-| # | Student Name | Assigned Role / Contribution |
-| :---: | :--- | :--- |
-| 1 | **Hossam Amr Mahmoud** | Requirements & Topology Design |
-| 2 | **Ibrahim Sherif Ibrahim** | VLSM IP Addressing & VLAN Plan |
-| 3 | **Mohamed Selim Helal** | Hardware Selection & BoM Costing |
-| 4 | **Ibrahim Husain Ibrahim** | Wireless RF Design & Coverage |
-| 5 | **Mahmoud Khaled Elsayed Nabawy** | Network Security & ACL Policies |
-| 6 | **Ahmed Yasser Ahmed Mohamed** | OSPF & High Availability Engineering |
-| 7 | **Abdelrhman Ehab Soliman** | Cisco Packet Tracer Implementation |
-| 8 | **Youssef Mohamed Sayed Mahmoud** | Testing, Verification & Documentation |
+**Mahmoud Khaled Elsayed Nabawy**
+- GitHub: [@mahmoud738738](https://github.com/mahmoud738738)
