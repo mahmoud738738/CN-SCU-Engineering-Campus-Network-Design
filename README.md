@@ -58,7 +58,7 @@ This repository provides a complete, fault-tolerant campus network design engine
 ## Repository Structure
 
 ```text
-SCU-Engineering-Campus-Network-Design/
+CN-SCU-Engineering-Campus-Network-Design/
 ├── simulation/
 │   └── SCU_Engineering_Campus_Network.pkt              # Cisco Packet Tracer 9.0.1 file (46 devices, 41 links)
 ├── docs/
