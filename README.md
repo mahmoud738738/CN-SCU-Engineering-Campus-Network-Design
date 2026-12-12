@@ -1,6 +1,6 @@
 # SCU Engineering Campus — Enterprise Network Design (ELE 251)
 
-An enterprise multi-building campus network architecture, VLSM addressing plan, multi-layer security implementation, and **Cisco Packet Tracer 9.0.1** simulation for the **Faculty of Engineering (SCU Old Engineering, SCU New Engineering, and SCU Workshop Building)** — Course **ELE 251: Computer Networks**, supervised by **Dr. Ahmed Magdy** (Faculty of Engineering, New Ismailia National University — AIEP Third Year).
+An enterprise multi-building campus network architecture, VLSM addressing plan, multi-layer security implementation, and **Cisco Packet Tracer 9.0.1** simulation for the **Faculty of Engineering (SCU Old Engineering, SCU New Engineering, and SCU Workshop Building)** — Course **ELE 251: Computer Networks**, supervised by **Dr. Ahmed Magdy** (Faculty of Engineering — AIEP Third Year).
 
 ---
 
