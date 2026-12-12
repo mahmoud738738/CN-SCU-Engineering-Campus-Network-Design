@@ -1,0 +1,9 @@
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.pptx
+~$*.docx
+~$*.pdf
+*.tmp
+*.bak
